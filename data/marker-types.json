@@ -2,9 +2,6 @@
   "Lasagna": {
     "icon": "icons/garfield2_collect.png"
   },
-  "Lasagna Route": {
-    "color": "#c0602a"
-  },
   "Mission": {
     "color": "#e6194b",
     "iconBy": "mission",
@@ -33,5 +30,11 @@
   },
   "Switch": {
     "color": "#42d4f4"
+  },
+  "Checkpoint": {
+    "color": "#da31a8"
+  },
+  "Checkpoint Volume": {
+    "color": "#da31a8"
   }
 }
